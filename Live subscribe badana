@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Live Subscribe Boost</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(45deg, #ff0000, #ff9900);
+    text-align:center;
+    color:white;
+}
+.header {
+    background:black;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+.live-box {
+    margin:20px;
+    padding:20px;
+    background:white;
+    color:black;
+    border-radius:10px;
+}
+.live-count {
+    font-size:40px;
+    color:red;
+    font-weight:bold;
+}
+.button {
+    background:red;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+.button:hover {
+    background:darkred;
+}
+.qr {
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+🔥 LIVE SUBSCRIBE BOOST 🔥
+</div>
+
+<div class="live-box">
+<p>Current Live Subscribers:</p>
+<div class="live-count" id="subCount">1000</div>
+
+<br>
+<input type="text" placeholder="Enter Your Channel Link" style="padding:10px;width:80%;">
+
+<br><br>
+<button class="button" onclick="increase()">Increase Subscribers</button>
+
+<div class="qr">
+<p>Payment QR Code Here</p>
+<img src="your-qr.png" width="150">
+</div>
+
+</div>
+
+<script>
+function increase(){
+    var count = document.getElementById("subCount");
+    var current = parseInt(count.innerText);
+    count.innerText = current + 10;
+}
+</script>
+
+</body>
+</html>
